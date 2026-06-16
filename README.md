@@ -170,7 +170,4 @@ Web application version
 
 # Summary
 PowerWatchSA is a simple but powerful console system that helps:
-✔ Track power outages
-✔ Monitor community impact
-✔ Generate reports
-✔ Identify at-risk individuals
+Track power outages, Monitor community impact, Generate reports, Identify at-risk individuals
